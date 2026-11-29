@@ -1,4 +1,4 @@
-# Anomaly Detection
+# Industrialc Anomaly Detection
 
 ## Overview
 
